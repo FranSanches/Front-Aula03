@@ -1,0 +1,51 @@
+
+h1{
+    text-align: center;
+    color: rgb(255, 0, 0);
+    font-weight: bold;
+}
+.box {
+    color: black;
+    width: 300px;
+    height: 150px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 20px auto;
+    background-color: lightblue;
+    text-align: center;
+    font-weight: bold;
+}
+
+p {
+    color: #000000;
+    text-align: center;
+    text-decoration: underline;
+    line-height: 1.6;
+    font-weight: bold;
+}
+
+.hero{
+    font-family: 'Raleway', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('imagem.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+    min-height: 100vh;
+}
+
+.gradiente {
+    font-family: 'Raleway', sans-serif;
+    color: black;
+    margin: 40px auto;
+    padding: 15px;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(to right, rgb(0, 255, 123), rgb(255, 0, 200));
+}
+
+
+
+
